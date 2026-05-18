@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Kaushalya Karnataka</string>
+
+    <string-array name="price_types">
+        <item>Fixed</item>
+        <item>Starting at</item>
+    </string-array>
+
+</resources>

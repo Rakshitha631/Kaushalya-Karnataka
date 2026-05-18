@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1565C0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔧 Register as Worker"
+            android:textColor="@android:color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fill all details to get hired 🌟"
+            android:textColor="#BBDEFB"
+            android:textSize="13sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="32dp"/>
+
+        <EditText
+            android:id="@+id/inputName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Full Name"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputCategory"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Category (e.g. Plumber, Cook)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputLocation"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Location (e.g. Bangalore, Mysore)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputPhone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Phone Number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputExperience"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Experience (e.g. 3 years)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="textCapSentences"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputDescription"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Describe your skills (optional)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputPrice"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Cost per Day (₹)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="number"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Work Images Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📸 Upload Work Photos (up to 5)"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnPickImages"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="+ Pick Images from Gallery"
+            android:backgroundTint="#0D47A1"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Image previews -->
+        <LinearLayout
+            android:id="@+id/layoutImagePreviews"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="REGISTER NOW"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#1565C0"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="32dp"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1565C0"
+    android:fillViewport="true"
+    android:clickable="true"
+    android:focusableInTouchMode="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔧"
+            android:textSize="60sp"
+            android:layout_marginTop="40dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Account"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Join Kaushalya Karnataka 🌟"
+            android:textSize="13sp"
+            android:textColor="#BBDEFB"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="40dp"/>
+
+        <EditText
+            android:id="@+id/inputRegName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your full name"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputRegPhone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your phone number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputRegEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your email"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputRegPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Min 6 characters"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#90CAF9"
+            android:background="@drawable/input_bg_dark"
+            android:padding="14dp"
+            android:inputType="textPassword"
+            android:layout_marginBottom="28dp"/>
+
+        <Button
+            android:id="@+id/btnRegisterNow"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="REGISTER NOW"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#1565C0"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="40dp"/>
+
+    </LinearLayout>
+</ScrollView>
